@@ -1,1 +1,28 @@
-
+{
+    "name": "RushTale-iOS",
+    "identifier": "com.justavmguy.rushtale.source",
+    "sourceURL": "https://raw.githubusercontent.com/Justavmguy/RushTaleiOS/main/source.json",
+    "apps": [
+        {
+            "name": "RushTale-iOS",
+            "bundleIdentifier": "com.Justavmguy.RushTale",
+            "developerName": "Justavmguy",
+            "subtitle": "A RushTale game for iOS",
+            "localizedDescription": "RushTale for iOS. I love RushTale.",
+            "iconURL": "https://raw.githubusercontent.com/Justavmguy/RushTaleAndroid/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+            "tintColor": "5AC8FA",
+            "category": "games",
+            "appID": "com.Justavmguy.RushTale",
+            "versions": [
+                {
+                    "version": "1.1",
+                    "date": "2026-12-05T00:39:56Z",
+                    "localizedDescription": "Initial AltStore/SideStore release.",
+                    "downloadURL": "https://github.com/Justavmguy/RushTaleiOS/releases/download/v1.1/RushTale-v1.1.ipa",
+                    "size": 2936893
+                }
+            ]
+        }
+    ],
+    "news": []
+}
